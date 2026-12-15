@@ -2,6 +2,7 @@ import Vue from "vue";
 import VueRouter from "vue-router";
 import HomeView from "../views/HomeView.vue";
 import GraderView from "../views/GraderView.vue";
+import { jwtDecode } from "jwt-decode";
 
 Vue.use(VueRouter);
 
@@ -71,8 +72,7 @@ function hasValidToken() {
   if (!token) return false;
 
   try {
-    const base64 = token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/");
-    const payload = JSON.parse(atob(base64));
+    const payload = jwtDecode(token);
     if (payload.exp * 1000 > Date.now()) return true;
   } catch (e) {
     console.error("token ไม่ถูกต้อง", e);
