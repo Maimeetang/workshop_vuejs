@@ -180,7 +180,6 @@ export default {
         console.error(err);
         if (await this.handleUnauthorized(err)) return;
 
-        // โหลดข้อมูลล่าสุดไม่ได้ ก็ยังใช้ข้อมูลที่เก็บไว้ได้ แต่แจ้งให้ทราบ
         this.errors = [
           err.response
             ? err.response.data?.message || "อัปเดตข้อมูลสินค้าไม่สำเร็จ"

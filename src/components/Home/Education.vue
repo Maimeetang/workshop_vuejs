@@ -5,7 +5,7 @@
       การศึกษา
     </v-card-title>
     <v-card-text>
-      <div class="text-subtitle-1 font-weight-bold">
+      <div class="font-weight-bold">
         {{ university }}
       </div>
       <div>{{ faculty }}</div>

@@ -22,7 +22,7 @@
             </v-row>
           </v-img>
           <v-card-title>{{ product.name }}</v-card-title>
-          <v-card-subtitle v-if="product.description">
+          <v-card-subtitle>
             {{ product.description }}
           </v-card-subtitle>
           <v-card-text>

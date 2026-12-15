@@ -10,7 +10,9 @@
       <v-text-field
         v-model="password"
         label="Password"
-        type="password"
+        :type="show ? 'text' : 'password'"
+        :append-icon="show ? 'mdi-eye' : 'mdi-eye-off'"
+        @click:append="show = !show"
         :rules="[(v) => !!v || 'กรุณากรอก password']"
       />
       <v-alert v-if="error" type="error">{{ error }}</v-alert>
@@ -36,6 +38,7 @@ export default {
       password: "",
       error: "",
       loading: false,
+      show: false,
     };
   },
 

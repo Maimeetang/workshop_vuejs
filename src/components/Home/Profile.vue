@@ -5,7 +5,7 @@
       <v-icon v-else size="80" color="#27285C">mdi-account</v-icon>
     </v-avatar>
     <h1>{{ fullName }}</h1>
-    <p class="text-h6 mb-3">ชื่อเล่น: {{ nickname }}</p>
+    <p class="mb-3">ชื่อเล่น: {{ nickname }}</p>
     <!-- <p class="text-body-2">{{ bio }}</p> -->
   </v-card>
 </template>

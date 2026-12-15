@@ -22,11 +22,11 @@ import AnimeComponent from "./Home/Anime.vue";
 
         <v-col cols="12" md="8">
           <FavouriteComponent />
-          <h2 class="mt-5">เกมที่ชอบ</h2>
+          <h2 class="mt-5 mb-3">เกมที่ชอบ</h2>
           <GameComponent />
-          <h2 class="mt-5">เพลงและอัลบั้มที่ชอบ</h2>
+          <h2 class="mt-5 mb-3">เพลงและอัลบั้มที่ชอบ</h2>
           <MusicComponent />
-          <h2 class="mt-5">อนิเมะที่ชอบ</h2>
+          <h2 class="mt-5 mb-3">อนิเมะที่ชอบ</h2>
           <AnimeComponent />
         </v-col>
       </v-row>
@@ -35,12 +35,9 @@ import AnimeComponent from "./Home/Anime.vue";
 </template>
 
 <style>
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai+Looped:wght@400;600&family=Mitr:wght@400;500&display=swap");
-
 .profile-page {
   min-height: 100vh;
   background: #eef0fa;
   color: #1f2044;
-  font-family: "IBM Plex Sans Thai Looped", sans-serif;
 }
 </style>
